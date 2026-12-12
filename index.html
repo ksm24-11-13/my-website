@@ -205,19 +205,29 @@
 </p>
 </section>
 <section class="topic feedback" id="feedback">
-<h2>Запитання про World Wide Web</h2>
-<p>Маєте запитання щодо історії вебу? Заповніть демонстраційну форму. Дані не надсилаються на сервер.</p>
-<form id="feedbackForm" novalidate>
-<label for="userName">Ім’я</label><input id="userName" name="name" required maxlength="80" autocomplete="given-name">
-<label for="userEmail">Електронна пошта</label><input id="userEmail" name="email" type="email" required autocomplete="email">
-<label for="userQuestion">Запитання (від 10 символів)</label><textarea id="userQuestion" name="question" required minlength="10" maxlength="1000" rows="4"></textarea>
-<button class="cta" type="submit">Перевірити форму</button>
+<h2>Зворотний зв’язок: World Wide Web</h2>
+<p>Навчальна форма. Повідомлення зберігаються лише у цьому браузері. Використовуйте тестові дані.</p>
+<form id="feedbackForm">
+<label for="userName">Ім’я (від 2 символів)</label>
+<input id="userName" name="name" type="text" required minlength="2" maxlength="80" autocomplete="given-name" placeholder="Ваше ім’я">
+<label for="userEmail">Електронна пошта</label>
+<input id="userEmail" name="email" type="email" required maxlength="254" placeholder="name@example.com" autocomplete="email">
+<label for="userTopic">Тема повідомлення</label>
+<select id="userTopic" name="topic" required><option value="">Оберіть тему</option><option>Історія вебу</option><option>HTML та CSS</option><option>JavaScript</option><option>Інше</option></select>
+<label for="userQuestion">Повідомлення (від 10 символів)</label>
+<textarea id="userQuestion" name="question" required minlength="10" maxlength="1000" rows="4" placeholder="Ваше повідомлення"></textarea>
+<label class="consent"><input id="consent" name="consent" type="checkbox" required> Підтверджую ознайомлення з локальним збереженням даних.</label>
+<button class="cta" type="submit">Надіслати</button>
 <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
-</form></section>
+</form>
+<h2>Збережені повідомлення</h2>
+<div id="savedMessages" aria-live="polite"></div>
+<button type="button" class="info-button" id="clearMessages">Видалити збережені повідомлення</button>
+</section>
 </main>
 <footer>
 <hr/>
-<p>Практична робота № 10</p>
+<p>Практична робота № 12</p>
 <p>
     Виконав: Марченко Ігор, КСМ 24 11
    </p>
